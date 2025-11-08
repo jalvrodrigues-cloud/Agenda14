@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.MainPage"
+    Title="Hotel 14">
+
+
+<VerticalStackLayout BackgroundColor="#F5DEB3">
+
+    <HorizontalStackLayout BackgroundColor="#8B4513"
+                           Padding="10"
+                           Spacing="20"
+                           HorizontalOptions="FillAndExpand">
+
+        <Label Text="Página Principal"
+               TextColor="#F5DEB3"
+               FontFamily="Book Antiqua"
+               FontAttributes="Bold"
+               FontSize="15"
+               HorizontalOptions="StartAndExpand" />
+
+        <Button Text="Sobre"
+                Clicked="OnToolbarSobreClicked"
+                TextColor="#F5DEB3"
+                FontFamily="Book Antiqua"
+                FontAttributes="Bold"
+                BackgroundColor="Transparent"
+                BorderWidth="0"
+                FontSize="15"/>
+
+        <Button Text="Avaliações"
+                Clicked="OnToolbarAvaliacoesClicked"
+                TextColor="#F5DEB3"
+                FontFamily="Book Antiqua"
+                FontAttributes="Bold"
+                BackgroundColor="Transparent"
+                BorderWidth="0"
+                FontSize="15"/>
+    </HorizontalStackLayout>
+
+    <VerticalStackLayout Padding="24" Spacing="20" VerticalOptions="Center">
+        <Label Text="Bem-vindo ao Hotel App!"
+               FontFamily="Book Antiqua"
+               FontAttributes="Bold"
+               TextColor="#8B4513"
+               FontSize="28"
+               HorizontalOptions="Center"/>
+        <Button Text="Ir para contratação"
+                Clicked="OnCounterClicked"
+                BackgroundColor="#8B4513"
+                TextColor="White"
+                CornerRadius="8"/>
+    </VerticalStackLayout>
+
+</VerticalStackLayout>
+
+</ContentPage>
+
+
+

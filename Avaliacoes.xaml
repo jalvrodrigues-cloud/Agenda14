@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Avaliacoes"
+             Title="Avaliações"
+             BackgroundColor="#F5F5DC">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+            <Label Text="Avaliações"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   TextColor="#8B4513"
+                   FontAttributes="Bold" />
+
+            <!-- Mauro -->
+            <Frame BackgroundColor="White" BorderColor="#8B4513" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Mauro, Amanda e filhos" FontSize="20" TextColor="#8B4513" FontAttributes="Bold"/>
+                    <Label Text="⭐️⭐️⭐️⭐️⭐️" FontSize="20" TextColor="#8B4513" />
+                    <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+                           FontSize="16" TextColor="#5C4033" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Cristina e Flávio -->
+            <Frame BackgroundColor="White" BorderColor="#8B4513" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Cristina e Flávio" FontSize="20" TextColor="#8B4513" FontAttributes="Bold"/>
+                    <Label Text="⭐️⭐️⭐️⭐️⭐️" FontSize="20" TextColor="#8B4513" />
+                    <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+                           FontSize="16" TextColor="#5C4033" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Carlos e Otávio -->
+            <Frame BackgroundColor="White" BorderColor="#8B4513" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Carlos e Otávio" FontSize="20" TextColor="#8B4513" FontAttributes="Bold"/>
+                    <Label Text="⭐️⭐️⭐️⭐️⭐️" FontSize="20" TextColor="#8B4513" />
+                    <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+                           FontSize="16" TextColor="#5C4033" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Voltar"
+                    BackgroundColor="#8B4513"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Clicked="OnVoltarClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
